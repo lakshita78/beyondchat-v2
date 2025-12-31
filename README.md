@@ -55,3 +55,23 @@
 | OpenAI API     |
 | (Content Update)|
 +----------------+
+ Backend Setup
+cd backend
+npm install
+Frontend Setup
+cd ../frontend
+npm install
+Environment Variables
+Create a .env file in /backend folder:
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+OPENAI_API_KEY=your_openai_api_key_here
+Running the Project
+Backend
+cd backend
+nodemon server.js
+Server runs at http://localhost:5000
+Frontend
+cd frontend
+npm start
+React app runs at http://localhost:3000
